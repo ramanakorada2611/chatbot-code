@@ -1,0 +1,21 @@
+
+.app-container {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.default-text-container {
+  text-align: center;
+  font-size: large;
+  color: rgb(25, 135, 84);
+}
+.loading-icon {
+  /* width: 40px; */
+  height: 40px;
+  margin: -15x;
+}
